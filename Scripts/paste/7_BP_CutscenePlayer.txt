@@ -1,0 +1,118 @@
+Begin Object Class=/Script/BlueprintGraph.K2Node_Event Name="K2Node_Event_1"
+   EventReference=(MemberParent="/Script/CoreUObject.Class'/Script/Engine.Actor'",MemberName="ReceiveBeginPlay")
+   bOverrideFunction=True
+   NodePosX=0
+   NodePosY=0
+   NodeGuid=9BA458837392441C8389CABD56E153A3
+   CustomProperties Pin (PinId=1C3AE4E3C6BC4B0E8CADC0549D68982D,PinName="then",Direction="EGPD_Output",PinType.PinCategory="exec",LinkedTo=(K2Node_DynamicCast_3 25AEF301032346599F66D872FBC63399,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_2"
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/Engine.GameplayStatics'",MemberName="GetGameInstance")
+   bIsPureFunc=True
+   NodePosX=0
+   NodePosY=200
+   NodeGuid=6A5001FB77C741C5B4D589980D505969
+   CustomProperties Pin (PinId=0C012BC37DC2453593E88E1C3107E077,PinName="WorldContextObject",PinType.PinCategory="object",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/CoreUObject.Object'",bHidden=True,)
+   CustomProperties Pin (PinId=07D2946223DD4B2B912365992F81EF91,PinName="ReturnValue",Direction="EGPD_Output",PinType.PinCategory="object",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/Engine.GameInstance'",LinkedTo=(K2Node_DynamicCast_3 591E29EDC2994E9D83D4AA123B29A5C8,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_DynamicCast Name="K2Node_DynamicCast_3"
+   TargetType="/Script/Engine.BlueprintGeneratedClass'/Game/Volodymyr/Level/GI_TheSix.GI_TheSix_C'"
+   NodePosX=250
+   NodePosY=0
+   NodeGuid=13C863C8091C48AD81C66D68B1F82530
+   CustomProperties Pin (PinId=25AEF301032346599F66D872FBC63399,PinName="execute",PinType.PinCategory="exec",LinkedTo=(K2Node_Event_1 1C3AE4E3C6BC4B0E8CADC0549D68982D,),)
+   CustomProperties Pin (PinId=963818BDCC5048FF98803A3E4D124CD2,PinName="then",Direction="EGPD_Output",PinType.PinCategory="exec",LinkedTo=(K2Node_IfThenElse_5 D7A11914DB1640AB825D270F841CCA3A,),)
+   CustomProperties Pin (PinId=ED5949BAA5544C5E802994151DB5D4AB,PinName="CastFailed",Direction="EGPD_Output",PinType.PinCategory="exec",)
+   CustomProperties Pin (PinId=591E29EDC2994E9D83D4AA123B29A5C8,PinName="Object",PinType.PinCategory="object",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/CoreUObject.Object'",LinkedTo=(K2Node_CallFunction_2 07D2946223DD4B2B912365992F81EF91,),)
+   CustomProperties Pin (PinId=8606D9417A1C4DF5921B80FD3AA799C7,PinName="AsGI The Six",Direction="EGPD_Output",PinType.PinCategory="object",PinType.PinSubCategoryObject="/Script/Engine.BlueprintGeneratedClass'/Game/Volodymyr/Level/GI_TheSix.GI_TheSix_C'",LinkedTo=(K2Node_VariableGet_4 AB1F27F2B700429C87EB5E4CD73B6F19,K2Node_VariableSet_6 E687106B7F744F389A715A93054E638A,),)
+   CustomProperties Pin (PinId=6FF43E4EE068477DBDCD2B3EB1B45FEC,PinName="bSuccess",Direction="EGPD_Output",PinType.PinCategory="bool",bHidden=True,)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_VariableGet Name="K2Node_VariableGet_4"
+   VariableReference=(MemberParent="/Script/Engine.BlueprintGeneratedClass'/Game/Volodymyr/Level/GI_TheSix.GI_TheSix_C'",MemberName="IntroPlayed")
+   NodePosX=550
+   NodePosY=250
+   NodeGuid=201119BC941E457C938919EF3F8272FE
+   CustomProperties Pin (PinId=A6F802A3D0FF4DD199CC5B437DC8523E,PinName="IntroPlayed",Direction="EGPD_Output",PinType.PinCategory="bool",LinkedTo=(K2Node_IfThenElse_5 9F2816D59C314AB5B50B33C5CAE6E402,),)
+   CustomProperties Pin (PinId=AB1F27F2B700429C87EB5E4CD73B6F19,PinName="self",PinType.PinCategory="object",PinType.PinSubCategoryObject="/Script/Engine.BlueprintGeneratedClass'/Game/Volodymyr/Level/GI_TheSix.GI_TheSix_C'",LinkedTo=(K2Node_DynamicCast_3 8606D9417A1C4DF5921B80FD3AA799C7,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_IfThenElse Name="K2Node_IfThenElse_5"
+   NodePosX=550
+   NodePosY=0
+   NodeGuid=C3C1F25A3E3647D487B30690FD4D64ED
+   CustomProperties Pin (PinId=D7A11914DB1640AB825D270F841CCA3A,PinName="execute",PinType.PinCategory="exec",LinkedTo=(K2Node_DynamicCast_3 963818BDCC5048FF98803A3E4D124CD2,),)
+   CustomProperties Pin (PinId=9F2816D59C314AB5B50B33C5CAE6E402,PinName="Condition",PinType.PinCategory="bool",LinkedTo=(K2Node_VariableGet_4 A6F802A3D0FF4DD199CC5B437DC8523E,),)
+   CustomProperties Pin (PinId=498BCDD0BD42426C9CC229D48853ED2F,PinName="then",Direction="EGPD_Output",PinType.PinCategory="exec",)
+   CustomProperties Pin (PinId=5DF41186161741D4869290742E96ECDA,PinName="else",Direction="EGPD_Output",PinType.PinCategory="exec",LinkedTo=(K2Node_VariableSet_6 B070E5F2A1B042AF847A1609FA52254F,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_VariableSet Name="K2Node_VariableSet_6"
+   VariableReference=(MemberParent="/Script/Engine.BlueprintGeneratedClass'/Game/Volodymyr/Level/GI_TheSix.GI_TheSix_C'",MemberName="IntroPlayed")
+   NodePosX=800
+   NodePosY=0
+   NodeGuid=CB231AC3710A4CD7BC0FC28FA3550FF4
+   CustomProperties Pin (PinId=B070E5F2A1B042AF847A1609FA52254F,PinName="execute",PinType.PinCategory="exec",LinkedTo=(K2Node_IfThenElse_5 5DF41186161741D4869290742E96ECDA,),)
+   CustomProperties Pin (PinId=BAA2F3C8B94E409CA051273AE6A60DE1,PinName="then",Direction="EGPD_Output",PinType.PinCategory="exec",LinkedTo=(K2Node_CallFunction_8 B1606C9554BB40669CBC19E809D8E98A,),)
+   CustomProperties Pin (PinId=F58845467BB344D8ACBA0A4817A5CCB3,PinName="IntroPlayed",PinType.PinCategory="bool",DefaultValue="true",)
+   CustomProperties Pin (PinId=CFC220A387C94460B1EABBCD5B76341F,PinName="Output_Get",Direction="EGPD_Output",PinType.PinCategory="bool",)
+   CustomProperties Pin (PinId=E687106B7F744F389A715A93054E638A,PinName="self",PinType.PinCategory="object",PinType.PinSubCategoryObject="/Script/Engine.BlueprintGeneratedClass'/Game/Volodymyr/Level/GI_TheSix.GI_TheSix_C'",LinkedTo=(K2Node_DynamicCast_3 8606D9417A1C4DF5921B80FD3AA799C7,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_7"
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/Engine.GameplayStatics'",MemberName="GetPlayerController")
+   bIsPureFunc=True
+   NodePosX=800
+   NodePosY=300
+   NodeGuid=F2B31BE4374A4998B5A62FA3BB3B9F54
+   CustomProperties Pin (PinId=328BAE7C4D7A43098CC30AA90A8B0BF1,PinName="WorldContextObject",PinType.PinCategory="object",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/CoreUObject.Object'",bHidden=True,)
+   CustomProperties Pin (PinId=84E7931DC6F1419B86F59BE215B1195E,PinName="PlayerIndex",PinType.PinCategory="int",DefaultValue="0",)
+   CustomProperties Pin (PinId=85441013C6C24FCDA692C71C05451F54,PinName="ReturnValue",Direction="EGPD_Output",PinType.PinCategory="object",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/Engine.PlayerController'",LinkedTo=(K2Node_CallFunction_8 05AB8169ACE841148D453718BF9D8B88,K2Node_CallFunction_8 F8EEA18F8EE441388067785A7620BD41,K2Node_CallFunction_12 6C3C87327B6C4553AE1F015643A9726C,K2Node_CallFunction_12 0AF9CDB6DFF747AEBF9FE6A761D20AAB,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_8"
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/Engine.Actor'",MemberName="DisableInput")
+   NodePosX=1100
+   NodePosY=0
+   NodeGuid=1CCCA5A82F6B4C84ACBD424F1A876BF8
+   CustomProperties Pin (PinId=B1606C9554BB40669CBC19E809D8E98A,PinName="execute",PinType.PinCategory="exec",LinkedTo=(K2Node_VariableSet_6 BAA2F3C8B94E409CA051273AE6A60DE1,),)
+   CustomProperties Pin (PinId=DC7893793513408B84898B46EE6101AD,PinName="then",Direction="EGPD_Output",PinType.PinCategory="exec",LinkedTo=(K2Node_CallFunction_9 F33ACB883F3941108AB532CDD7ABB48B,),)
+   CustomProperties Pin (PinId=05AB8169ACE841148D453718BF9D8B88,PinName="self",PinType.PinCategory="object",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/Engine.Actor'",LinkedTo=(K2Node_CallFunction_7 85441013C6C24FCDA692C71C05451F54,),)
+   CustomProperties Pin (PinId=F8EEA18F8EE441388067785A7620BD41,PinName="PlayerController",PinType.PinCategory="object",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/Engine.PlayerController'",LinkedTo=(K2Node_CallFunction_7 85441013C6C24FCDA692C71C05451F54,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_9"
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/LevelSequence.LevelSequencePlayer'",MemberName="CreateLevelSequencePlayer")
+   NodePosX=1400
+   NodePosY=0
+   NodeGuid=2382C266DED74F53BB06D7606136D667
+   CustomProperties Pin (PinId=F33ACB883F3941108AB532CDD7ABB48B,PinName="execute",PinType.PinCategory="exec",LinkedTo=(K2Node_CallFunction_8 DC7893793513408B84898B46EE6101AD,),)
+   CustomProperties Pin (PinId=F8DC2D6B2BC94DD2B2DEDC21E424DEB2,PinName="then",Direction="EGPD_Output",PinType.PinCategory="exec",LinkedTo=(K2Node_CallFunction_10 C3B8C826F02140E8BF226C8C8D42CBBA,),)
+   CustomProperties Pin (PinId=8862A9972C1042A2AA253086E51D5A15,PinName="WorldContextObject",PinType.PinCategory="object",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/CoreUObject.Object'",bHidden=True,)
+   CustomProperties Pin (PinId=55AB6ED0E7E04D80BA2B91550F1A2ADE,PinName="LevelSequence",PinType.PinCategory="object",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/LevelSequence.LevelSequence'",DefaultObject="/Game/Volodymyr/Cutscene/LS_Intro.LS_Intro",)
+   CustomProperties Pin (PinId=3B4E5372352D45D7A3A784ADB4E1E746,PinName="ReturnValue",Direction="EGPD_Output",PinType.PinCategory="object",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/LevelSequence.LevelSequencePlayer'",LinkedTo=(K2Node_CallFunction_10 3664A5F71AA54C568DA8C0AB5E64A5D9,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_10"
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/MovieScene.MovieSceneSequencePlayer'",MemberName="Play")
+   NodePosX=1800
+   NodePosY=0
+   NodeGuid=693526A54DE848CA88A5102561F1152E
+   CustomProperties Pin (PinId=C3B8C826F02140E8BF226C8C8D42CBBA,PinName="execute",PinType.PinCategory="exec",LinkedTo=(K2Node_CallFunction_9 F8DC2D6B2BC94DD2B2DEDC21E424DEB2,),)
+   CustomProperties Pin (PinId=5FA692D69FE2433FA677FBCAA3F038CF,PinName="then",Direction="EGPD_Output",PinType.PinCategory="exec",LinkedTo=(K2Node_CallFunction_11 3D1F31C9E17141FC93A155B0B071BBA2,),)
+   CustomProperties Pin (PinId=3664A5F71AA54C568DA8C0AB5E64A5D9,PinName="self",PinType.PinCategory="object",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/MovieScene.MovieSceneSequencePlayer'",LinkedTo=(K2Node_CallFunction_9 3B4E5372352D45D7A3A784ADB4E1E746,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_11"
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/Engine.KismetSystemLibrary'",MemberName="Delay")
+   NodePosX=2100
+   NodePosY=0
+   NodeGuid=8875B24D7DF84B1FB6266D9792B22BCB
+   CustomProperties Pin (PinId=3D1F31C9E17141FC93A155B0B071BBA2,PinName="execute",PinType.PinCategory="exec",LinkedTo=(K2Node_CallFunction_10 5FA692D69FE2433FA677FBCAA3F038CF,),)
+   CustomProperties Pin (PinId=C0D13745B6AE44CE9AB01A3AADBAFD79,PinName="then",Direction="EGPD_Output",PinType.PinCategory="exec",LinkedTo=(K2Node_CallFunction_12 E79612A9EA72440FB1FD1A5150C5B7A3,),)
+   CustomProperties Pin (PinId=9305FD2ED1C94589951BA5D2F498CF7E,PinName="WorldContextObject",PinType.PinCategory="object",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/CoreUObject.Object'",bHidden=True,)
+   CustomProperties Pin (PinId=F7BD2482502442C58D5708605A5CF02F,PinName="Duration",PinType.PinCategory="real",PinType.PinSubCategory="float",DefaultValue="5.000000",)
+   CustomProperties Pin (PinId=75A19CCB08DB46B89C0042D488A6FC5A,PinName="LatentInfo",PinType.PinCategory="struct",PinType.PinSubCategoryObject="/Script/CoreUObject.ScriptStruct'/Script/Engine.LatentActionInfo'",bHidden=True,)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_12"
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/Engine.Actor'",MemberName="EnableInput")
+   NodePosX=2400
+   NodePosY=0
+   NodeGuid=8F122454C2C642A880A23CB07E4ACDFB
+   CustomProperties Pin (PinId=E79612A9EA72440FB1FD1A5150C5B7A3,PinName="execute",PinType.PinCategory="exec",LinkedTo=(K2Node_CallFunction_11 C0D13745B6AE44CE9AB01A3AADBAFD79,),)
+   CustomProperties Pin (PinId=6646D1F7F192424D8A37C894143EDDD3,PinName="then",Direction="EGPD_Output",PinType.PinCategory="exec",)
+   CustomProperties Pin (PinId=6C3C87327B6C4553AE1F015643A9726C,PinName="self",PinType.PinCategory="object",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/Engine.Actor'",LinkedTo=(K2Node_CallFunction_7 85441013C6C24FCDA692C71C05451F54,),)
+   CustomProperties Pin (PinId=0AF9CDB6DFF747AEBF9FE6A761D20AAB,PinName="PlayerController",PinType.PinCategory="object",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/Engine.PlayerController'",LinkedTo=(K2Node_CallFunction_7 85441013C6C24FCDA692C71C05451F54,),)
+End Object

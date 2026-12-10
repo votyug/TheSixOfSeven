@@ -1,0 +1,67 @@
+Begin Object Class=/Script/BlueprintGraph.K2Node_Self Name="K2Node_Self_0"
+   NodePosX=200
+   NodePosY=300
+   NodeGuid=1F4146A7B3E04D3C9C5CE18E40A3E7FD
+   CustomProperties Pin (PinId=393379F8696D4BA288098B2ACD2F7C26,PinName="self",Direction="EGPD_Output",PinType.PinCategory="object",PinType.PinSubCategory="self",PinType.PinSubCategoryObject=None,LinkedTo=(K2Node_CallFunction_GetBB 8B0FF8FC3F0A401985613E1943C2930B,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_GetBB"
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/AIModule.AIBlueprintHelperLibrary'",MemberName="GetBlackboard")
+   bIsPureFunc=True
+   NodePosX=420
+   NodePosY=300
+   NodeGuid=95D47D8C753F4994B513F07D102BD31C
+   CustomProperties Pin (PinId=8B0FF8FC3F0A401985613E1943C2930B,PinName="Target",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/Engine.Actor'",LinkedTo=(K2Node_Self_0 393379F8696D4BA288098B2ACD2F7C26,),)
+   CustomProperties Pin (PinId=37169BC6EBE6408EA8DFF89CECE81F5F,PinName="ReturnValue",Direction="EGPD_Output",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/AIModule.BlackboardComponent'",LinkedTo=(K2Node_CallFunction_SetObj 088FBE65065C42BEB2361A4D26684824,K2Node_CallFunction_SetVec 73F51CEACC094356A9A0CAE737E8402E,K2Node_CallFunction_Clear 25314CBB4AD24C5998EBBF91C9271CC1,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_SetObj"
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/AIModule.BlackboardComponent'",MemberName="SetValueAsObject")
+   NodePosX=700
+   NodePosY=0
+   NodeGuid=3690B2D5EC04400886E83D109C6365DF
+   CustomProperties Pin (PinId=1DC71B9A32ED471CB7B3F84A6CD54FBC,PinName="execute",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,)
+   CustomProperties Pin (PinId=6BC34E8492094470B2F0A796E0B373ED,PinName="then",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,LinkedTo=(K2Node_CallFunction_Delay 5F13A8510BF14B619A555DEB363917C5,),)
+   CustomProperties Pin (PinId=088FBE65065C42BEB2361A4D26684824,PinName="self",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/AIModule.BlackboardComponent'",LinkedTo=(K2Node_CallFunction_GetBB 37169BC6EBE6408EA8DFF89CECE81F5F,),)
+   CustomProperties Pin (PinId=C6C46C3E86704982AE7801132462D808,PinName="KeyName",PinType.PinCategory="name",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,DefaultValue="TargetActor",)
+   CustomProperties Pin (PinId=4D8DF7E7034446E4BECB2ABF3911249E,PinName="ObjectValue",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/CoreUObject.Object'",)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_Delay"
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/Engine.KismetSystemLibrary'",MemberName="RetriggerableDelay")
+   NodePosX=1050
+   NodePosY=0
+   NodeGuid=C9BCC76B30084779B44F62DD1414DB5F
+   CustomProperties Pin (PinId=5F13A8510BF14B619A555DEB363917C5,PinName="execute",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,LinkedTo=(K2Node_CallFunction_SetObj 6BC34E8492094470B2F0A796E0B373ED,),)
+   CustomProperties Pin (PinId=2D1B2A09D0B84931BBA0FAB73A26E1EF,PinName="then",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,LinkedTo=(K2Node_CallFunction_SetVec 927FC842CC454B6E9AB000FB399D184F,),)
+   CustomProperties Pin (PinId=EF2B60213A6440FCB608872D33243DF5,PinName="WorldContextObject",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/CoreUObject.Object'",bHidden=True,)
+   CustomProperties Pin (PinId=1ACF30B0D53044BB97FE4A71A4E89DEE,PinName="Duration",PinType.PinCategory="real",PinType.PinSubCategory="float",PinType.PinSubCategoryObject=None,DefaultValue="2.000000",)
+   CustomProperties Pin (PinId=6DFB4E76140F45DC9CC3452F4ECE2450,PinName="LatentInfo",PinType.PinCategory="struct",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.ScriptStruct'/Script/Engine.LatentActionInfo'",bHidden=True,)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_SetVec"
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/AIModule.BlackboardComponent'",MemberName="SetValueAsVector")
+   NodePosX=1350
+   NodePosY=0
+   NodeGuid=663906CDA7A04E81A38D0016573B9052
+   CustomProperties Pin (PinId=927FC842CC454B6E9AB000FB399D184F,PinName="execute",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,LinkedTo=(K2Node_CallFunction_Delay 2D1B2A09D0B84931BBA0FAB73A26E1EF,),)
+   CustomProperties Pin (PinId=9438F5F6AC914F6D8F4D005403A9C9DD,PinName="then",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,LinkedTo=(K2Node_CallFunction_Clear 3AAFFC4C4D9244A591250746131CF8FF,),)
+   CustomProperties Pin (PinId=73F51CEACC094356A9A0CAE737E8402E,PinName="self",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/AIModule.BlackboardComponent'",LinkedTo=(K2Node_CallFunction_GetBB 37169BC6EBE6408EA8DFF89CECE81F5F,),)
+   CustomProperties Pin (PinId=4F34C32174F94C2AA85E085F57866697,PinName="KeyName",PinType.PinCategory="name",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,DefaultValue="PatrolLocation",)
+   CustomProperties Pin (PinId=7E8F7AC9A349454AA86F543BBD0939A9,PinName="VectorValue",PinType.PinCategory="struct",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.ScriptStruct'/Script/CoreUObject.Vector'",LinkedTo=(K2Node_CallFunction_Loc 1622218F9F8547438B43C6FA39CB17AF,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_Clear"
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/AIModule.BlackboardComponent'",MemberName="ClearValue")
+   NodePosX=1700
+   NodePosY=0
+   NodeGuid=64BCC58FE633418E91482F31DD22B69C
+   CustomProperties Pin (PinId=3AAFFC4C4D9244A591250746131CF8FF,PinName="execute",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,LinkedTo=(K2Node_CallFunction_SetVec 9438F5F6AC914F6D8F4D005403A9C9DD,),)
+   CustomProperties Pin (PinId=BBD12C677EEE4A57B961F860B6E47BA0,PinName="then",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,)
+   CustomProperties Pin (PinId=25314CBB4AD24C5998EBBF91C9271CC1,PinName="self",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/AIModule.BlackboardComponent'",LinkedTo=(K2Node_CallFunction_GetBB 37169BC6EBE6408EA8DFF89CECE81F5F,),)
+   CustomProperties Pin (PinId=3A0FCB43F5EA4969A84621DFEF2CA0B1,PinName="KeyName",PinType.PinCategory="name",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,DefaultValue="TargetActor",)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_Loc"
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/Engine.Actor'",MemberName="K2_GetActorLocation")
+   bIsPureFunc=True
+   NodePosX=1050
+   NodePosY=250
+   NodeGuid=5F3B9FF6C7DD4E3A84AA8D7934F95E12
+   CustomProperties Pin (PinId=FA5DC30349DE43B996569F8C855F4EC2,PinName="self",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/Engine.Actor'",)
+   CustomProperties Pin (PinId=1622218F9F8547438B43C6FA39CB17AF,PinName="ReturnValue",Direction="EGPD_Output",PinType.PinCategory="struct",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.ScriptStruct'/Script/CoreUObject.Vector'",LinkedTo=(K2Node_CallFunction_SetVec 7E8F7AC9A349454AA86F543BBD0939A9,),)
+End Object

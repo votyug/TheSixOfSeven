@@ -52,8 +52,8 @@ wall_x("Wall_South", 0, 0, 1600)
 wall_x("Wall_North", 1200, 0, 1600)
 wall_y("Wall_West_FrontDoor", 0, 0, 1200, [(540, 660)])
 wall_y("Wall_East_BackDoor", 1600, 0, 1200, [(540, 660)])
-wall_x("Wall_Corridor_S", 500, 0, 1600, [(400, 520), (1240, 1360)])
-wall_x("Wall_Corridor_N", 700, 0, 1600, [(340, 460), (1140, 1260)])
+wall_x("Wall_Corridor_S", 500, 0, 1600, [(370, 550), (1210, 1390)])  # 1.6 m doors so the NavMesh connects rooms
+wall_x("Wall_Corridor_N", 700, 0, 1600, [(310, 490), (1110, 1290)])
 wall_y("Wall_Living_Storage", 1000, 0, 500)
 wall_y("Wall_Bedroom_Kitchen", 800, 700, 1200)
 # lintels above doors (door height 220)
@@ -61,7 +61,7 @@ for nm, x, y, along_x in [("Lintel_Front", 0, 600, False), ("Lintel_Back", 1600,
                           ("Lintel_Living", 460, 500, True), ("Lintel_Storage", 1300, 500, True),
                           ("Lintel_Bedroom", 400, 700, True), ("Lintel_Kitchen", 1200, 700, True)]:
     if along_x:
-        box(nm, x, y, Z0 + 260, 120, T, 80)
+        box(nm, x, y, Z0 + 260, 180, T, 80)
     else:
         box(nm, x, y, Z0 + 260, T, 120, 80)
 

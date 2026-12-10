@@ -105,7 +105,7 @@ eas = unreal.get_editor_subsystem(unreal.EditorActorSubsystem)
 les.load_level("/Game/Maps/L_House")
 cls = unreal.BlueprintEditorLibrary.generated_class(enemy)
 if not [a for a in eas.get_all_level_actors() if a.get_class() == cls]:
-    e = eas.spawn_actor_from_class(cls, unreal.Vector(1200, 950, 100), unreal.Rotator(0, 180, 0))
+    e = eas.spawn_actor_from_class(cls, unreal.Vector(1200, 950, 100), unreal.Rotator(roll=0, pitch=0, yaw=180))
     e.set_folder_path("Enemy")
 les.save_current_level()
 log("create_enemy_assets.py: done")

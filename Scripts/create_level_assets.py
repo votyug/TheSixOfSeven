@@ -85,7 +85,7 @@ if not eal.does_asset_exist(GAR):
     car = eas.spawn_actor_from_class(unreal.StaticMeshActor, unreal.Vector(600, 0, 60))
     car.static_mesh_component.set_static_mesh(cube)
     car.set_actor_scale3d(unreal.Vector(4.5, 2, 1.2)); car.set_actor_label("Car_Placeholder")
-    eas.spawn_actor_from_class(unreal.DirectionalLight, unreal.Vector(0, 0, 500), unreal.Rotator(-40, -50, 0))
+    eas.spawn_actor_from_class(unreal.DirectionalLight, unreal.Vector(0, 0, 500), unreal.Rotator(roll=0, pitch=-40, yaw=-50))
     eas.spawn_actor_from_class(unreal.SkyLight, unreal.Vector(0, 0, 400))
     eas.spawn_actor_from_class(unreal.SkyAtmosphere, unreal.Vector(0, 0, 0))
     eas.spawn_actor_from_class(unreal.PlayerStart, unreal.Vector(-1000, 0, 100))

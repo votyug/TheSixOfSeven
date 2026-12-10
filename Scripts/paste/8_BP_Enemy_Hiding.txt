@@ -1,0 +1,29 @@
+Begin Object Class=/Script/BlueprintGraph.K2Node_DynamicCast Name="K2Node_DynamicCast_1"
+   TargetType="/Script/Engine.BlueprintGeneratedClass'/Game/Anton/Blueprints/BP_PlayerCharacter.BP_PlayerCharacter_C'"
+   NodePosX=0
+   NodePosY=0
+   NodeGuid=F0F304D3EDAC40E9B7495A0FCB58E2DF
+   CustomProperties Pin (PinId=DA5B62F0FCDE4FE9BC57B9111FE87FFB,PinName="execute",PinType.PinCategory="exec",)
+   CustomProperties Pin (PinId=D9F8C1DD9F34419CB880C9E83C3B7C6F,PinName="then",Direction="EGPD_Output",PinType.PinCategory="exec",LinkedTo=(K2Node_IfThenElse_3 4FBDCBC9ECF84547B002F76ED244F621,),)
+   CustomProperties Pin (PinId=70E44C596FE24211836DE4F3F4287A4D,PinName="CastFailed",Direction="EGPD_Output",PinType.PinCategory="exec",)
+   CustomProperties Pin (PinId=8394BF103B5D45108D621D8BF2820D80,PinName="Object",PinType.PinCategory="object",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/CoreUObject.Object'",)
+   CustomProperties Pin (PinId=A42B91973AFA40C390FF7929C95CCDFA,PinName="AsBP Player Character",Direction="EGPD_Output",PinType.PinCategory="object",PinType.PinSubCategoryObject="/Script/Engine.BlueprintGeneratedClass'/Game/Anton/Blueprints/BP_PlayerCharacter.BP_PlayerCharacter_C'",LinkedTo=(K2Node_VariableGet_2 9E615A8DE7D4479C9E037F78DCE9CE2F,),)
+   CustomProperties Pin (PinId=C82E0AE5A15E4B0E9DDE511C1B5A084E,PinName="bSuccess",Direction="EGPD_Output",PinType.PinCategory="bool",bHidden=True,)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_VariableGet Name="K2Node_VariableGet_2"
+   VariableReference=(MemberParent="/Script/Engine.BlueprintGeneratedClass'/Game/Anton/Blueprints/BP_PlayerCharacter.BP_PlayerCharacter_C'",MemberName="IsHiding")
+   NodePosX=0
+   NodePosY=200
+   NodeGuid=F1F226FBE55B446BBB184B600DB3C592
+   CustomProperties Pin (PinId=85FDCA5EE91146FD85CEFD4104C6F6F6,PinName="IsHiding",Direction="EGPD_Output",PinType.PinCategory="bool",LinkedTo=(K2Node_IfThenElse_3 F2252DE9A3E9402E8F1FB15FB59383E4,),)
+   CustomProperties Pin (PinId=9E615A8DE7D4479C9E037F78DCE9CE2F,PinName="self",PinType.PinCategory="object",PinType.PinSubCategoryObject="/Script/Engine.BlueprintGeneratedClass'/Game/Anton/Blueprints/BP_PlayerCharacter.BP_PlayerCharacter_C'",LinkedTo=(K2Node_DynamicCast_1 A42B91973AFA40C390FF7929C95CCDFA,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_IfThenElse Name="K2Node_IfThenElse_3"
+   NodePosX=300
+   NodePosY=0
+   NodeGuid=EB2843451A3246C3AA42F632F11B296F
+   CustomProperties Pin (PinId=4FBDCBC9ECF84547B002F76ED244F621,PinName="execute",PinType.PinCategory="exec",LinkedTo=(K2Node_DynamicCast_1 D9F8C1DD9F34419CB880C9E83C3B7C6F,),)
+   CustomProperties Pin (PinId=F2252DE9A3E9402E8F1FB15FB59383E4,PinName="Condition",PinType.PinCategory="bool",LinkedTo=(K2Node_VariableGet_2 85FDCA5EE91146FD85CEFD4104C6F6F6,),)
+   CustomProperties Pin (PinId=686418EBEF1747F3813CC4885768A607,PinName="then",Direction="EGPD_Output",PinType.PinCategory="exec",)
+   CustomProperties Pin (PinId=AAA642D289234162A1589B7A87A8EBD8,PinName="else",Direction="EGPD_Output",PinType.PinCategory="exec",)
+End Object

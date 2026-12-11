@@ -1,9 +1,0 @@
-Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_Lit_D"
-   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/Engine.KismetSystemLibrary'",MemberName="MakeLiteralName")
-   bIsPureFunc=True
-   NodePosX=0
-   NodePosY=0
-   NodeGuid=8A37205DA5CE4592A45CE27558BF2ACB
-   CustomProperties Pin (PinId=CD59D39635E84D42BF2E8AC71ABAF684,PinName="Value",PinType.PinCategory="name",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,DefaultValue="PatrolLocation",)
-   CustomProperties Pin (PinId=EAD6DEDD193C4F9BA1548602E6D6E23E,PinName="ReturnValue",Direction="EGPD_Output",PinType.PinCategory="name",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,)
-End Object
